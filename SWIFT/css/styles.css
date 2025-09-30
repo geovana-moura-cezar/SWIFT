@@ -1,0 +1,197 @@
+.cart-title {
+  color: #000;
+  font-weight: bold;
+}
+.cart-summary {
+  background: #fff;
+  border: 1px solid #fff;
+}
+.cart-price, .cart-total {
+  color: #D0402D;
+  font-weight: bold;
+}
+.cart-remove {
+  color: #D0402D !important;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.cart-item {
+  background: #fff;
+  border-left: 4px solid #D0402D;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+.cart-btn-qty {
+  border-color: #D0402D;
+  color: #D0402D;
+}
+.cart-btn-qty:hover {
+  background: #D0402D;
+  color: #fff;
+}
+.bg-grey {
+  background-color: #D9D9D9;
+}
+.bg-white {
+  background-color: white;
+}
+.text-swift {
+  color: #D0402D;
+  font-weight: bold;
+}
+.text-grey {
+  color: grey;
+}
+.btn-swift {
+  background-color:#D0402D;
+  color: white;
+  font-size: 70%;
+  font-weight: bold;
+}
+.btn-swift:hover {
+  background-color: #A52A1C;
+  color: white;
+}
+.bg-swift {
+  background-color: #D0402D;
+  color: white;
+}
+.card {
+  min-height: 100%;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+.card-gradient {
+  position: absolute;
+  bottom: 0; 
+  left: 0;
+  width: 100%;
+  height: 10%; /* altura da transição */
+  background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, #fff 90%);
+}
+
+/*Login Custom*/
+.bg-orange{
+  background-color: #D0402D;
+}
+.icon-size{
+  font-size: 215px;
+}
+.input_login{
+  border-radius:20px;
+  padding: 8px;
+  padding-left: 16px; 
+}
+.login_container{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.button_continuar{
+  border-radius: 20px;
+  padding: 8px;
+  background-color: #D0402D;
+  color: #fff;
+}
+.btn-finalizar-compra {
+  background: #d35400 !important;
+  color: #fff !important;
+  border: 1px solid #d35400 !important;
+}
+.btn-finalizar-compra:hover {
+  background: #b34700 !important;
+  color: #fff !important;
+}
+#btn-continuar-comprando {
+  background: #fff !important;
+  color: #D0402D !important;
+  border: 1px solid #D0402D !important;
+}
+#btn-continuar-comprando:hover {
+  background: #D0402D !important;
+  color: #fff !important;
+}
+.recomendacao-box {
+  border: 1px solid #e0e0e0;
+  background: #f5f5f5;
+  color: #222;
+}
+.recomendacao-titulo {
+  color: #222;
+  font-size: 1rem;
+  text-align: center;
+}
+.recomendacao-card {
+  align-items: center;
+  justify-content: center;
+}
+.recomendacao-img {
+  height: 158px;
+  width: 219px;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.recomendacao-nome {
+  font-size: 0.95rem;
+  text-align: center;
+  width: 100%;
+}
+.recomendacao-preco-label {
+  font-size: 0.85rem;
+  color: grey;
+  text-align: center;
+  width: 100%;
+}
+.recomendacao-preco {
+  font-size: 0.95rem;
+  color: #D0402D;
+  font-weight: bold;
+  text-align: center;
+  width: 100%;
+}
+
+.navbar {
+  border-bottom: 3px solid #D0402D; 
+  
+}
+footer {
+  background-color: #fff; 
+  font-size: 14px;
+}
+
+footer h6 {
+  color: #000;
+  margin-bottom: 12px;
+}
+
+footer a:hover {
+  color: #D0402D; 
+}
+
+.navbar :hover {
+  color: #D0402D;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.2s ;
+}
+
+.navbar-nav .nav-link:hover {
+  font-size: 1.0rem; 
+  font-weight: bold; 
+}
+
+.continuar-btn {
+  background-color: #D0402D;
+  border: none;
+  transition: all 0.2s;
+}
+
+.continuar-btn:hover {
+  font-size: 1.1rem; 
+  background-color: #b13309; 
+}
